@@ -10,10 +10,10 @@ requires-python = ">=3.12"
 dependencies = []
 
 [project.optional-dependencies]
-packaging = ["cryptography>=50.0.2,<51"]
-decryption = ["cryptography>=50.0.2,<51"]
-mcp = ["mcp==2.3.0"]
-mcp-test = ["mcp==2.3.0", "pyftpdlib==2.2.0"]
+packaging = ["cryptography>=50.0.2,<52"]
+decryption = ["cryptography>=50.0.2,<52"]
+mcp = ["mcp==2.4.1"]
+mcp-test = ["mcp==2.4.1", "pyftpdlib==2.2.0"]
 
 [project.scripts]
 ctr2wup = "host.cli:main"
